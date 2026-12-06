@@ -1,4 +1,4 @@
-package com.example.mixin;
+package com.github.y02127314-dotcom.atlasclient.mixin;
 
 import net.minecraft.client.gui.GuiMainMenu;
 import org.spongepowered.asm.mixin.Mixin;
